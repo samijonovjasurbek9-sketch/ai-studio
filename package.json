@@ -1,0 +1,4 @@
+{"name":"ai-studio-pro","version":"1.0.0","description":"AI creative studio","author":"AI Studio","main":"main.js",
+"scripts":{"start":"electron .","dist":"electron-builder --win"},
+"devDependencies":{"electron":"^36.3.1","electron-builder":"^26.0.12"},
+"build":{"appId":"uz.ai-studio.pro","productName":"AI Studio Pro","win":{"target":"nsis"},"files":["*.js","*.html","*.css","package.json"]}}

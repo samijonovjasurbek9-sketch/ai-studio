@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; media-src data:">
+<title>AI Studio Pro</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><h1>✦ AI Studio Pro</h1><button data-page="image">Rasm</button><button data-page="video">Video</button><button data-page="slides">Slaydlar</button><button data-page="settings">API Settings</button></nav>
+<main>
+<section id="image"><h2>Rasm yaratish</h2><textarea id="imagePrompt" placeholder="Rasmni tasvirlang..."></textarea>
+<select id="imageSize"><option value="1024x1024">Kvadrat</option><option value="1536x1024">Yotiq</option><option value="1024x1536">Tik</option></select>
+<select id="imageQuality"><option>medium</option><option>high</option><option>low</option></select>
+<button id="makeImage">Yaratish</button><button id="saveImage" disabled>Saqlash</button><div id="imageOut"></div></section>
+<section id="video" hidden><h2>Video yaratish</h2><textarea id="videoPrompt" placeholder="Videoni tasvirlang..."></textarea>
+<select id="videoRatio"><option>16:9</option><option>9:16</option></select>
+<select id="videoDuration"><option value="5">5 soniya</option><option value="8">8 soniya</option><option value="10">10 soniya</option><option value="15">15 soniya</option></select>
+<button id="makeVideo">Yaratish</button><button id="saveVideo" disabled>Saqlash</button><div id="videoOut"></div></section>
+<section id="slides" hidden><h2>Prezentatsiya</h2><textarea id="slideTopic" placeholder="Mavzu..."></textarea>
+<select id="slideCount"><option>5</option><option selected>8</option><option>10</option><option>12</option></select>
+<select id="slideLang"><option>Uzbek</option><option>English</option><option>Russian</option></select>
+<button id="makeSlides">Yaratish</button><button id="saveSlides" disabled>PDF saqlash</button><div id="slidesOut"></div></section>
+<section id="settings" hidden><h2>API Settings</h2>
+<label>OpenAI API key<input id="openaiKey" type="password"></label>
+<label>Google Cloud Project ID<input id="googleProject"></label>
+<label>Google access token<input id="googleToken" type="password"></label>
+<button id="saveSettings">Saqlash</button></section>
+<p id="status"></p></main><script src="renderer.js"></script></body></html>

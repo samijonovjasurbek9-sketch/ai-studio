@@ -1,0 +1,7 @@
+*{box-sizing:border-box}body{margin:0;display:flex;min-height:100vh;background:#090d18;color:#f3f5fb;font-family:Segoe UI,Arial,sans-serif}
+nav{width:220px;background:#0d1423;padding:20px}nav h1{font-size:18px}nav button{display:block;width:100%;text-align:left}
+main{flex:1;padding:30px;max-width:900px}
+button{margin:6px 6px 6px 0;padding:11px 18px;border:0;border-radius:9px;background:#7567ee;color:#fff;cursor:pointer}button:disabled{opacity:.4}
+textarea,input,select{display:block;width:100%;margin:8px 0;padding:12px;border:1px solid #2b3a55;border-radius:9px;background:#111a2b;color:#fff;font:inherit}textarea{height:130px}
+img,video{max-width:100%;margin-top:12px;border-radius:12px}
+.slide{margin-top:12px;padding:25px;border-radius:12px;background:#22204a;white-space:pre-wrap}
